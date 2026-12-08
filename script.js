@@ -216,12 +216,12 @@ const T = {
       ["Google AI", "Google / Coursera · 14 sept. 2026", "gai"],
       ["Complete KoboToolbox Training Course", "Udemy · 17 sept. 2026", "kobo"],
       [
-        "Certificat sur les bases du MEAL",
+        "MEAL Basics Certificate",
         "DisasterReady / Cornerstone Foundation · 12 oct. 2026",
         "dr",
       ],
       [
-        "Excel avancé pour l’analyse des données",
+        "Advanced Excel for Data Analysis",
         "Horizon Services Consulting · août 2025",
         "xl",
       ],
@@ -230,49 +230,49 @@ const T = {
     ],
     edu: [
       [
-        "Licence en informatique (Bachelor of Science in Computer Science)",
+        "Licence en informatique",
         "International University of East Africa, Kampala, Ouganda · 2021",
       ],
       [
-        "Diplôme d’État, option mathématiques et physique",
+        "Diplôme d’État, Mathématiques et Physique",
         "Collège Saint Paul, Bukavu, RDC",
       ],
     ],
     f_name: "Nom complet",
-    f_email: "Votre e-mail",
+    f_email: "Votre adresse e-mail",
     f_phone: "Téléphone",
     f_subject: "Objet",
     f_msg: "Message",
     f_send: "Envoyer le message",
-    f_ok: "Merci ! Votre message a bien été envoyé.",
-    f_err: "L’envoi a échoué. Écrivez-moi directement par e-mail.",
+    f_ok: "Merci ! Votre message a été envoyé.",
+    f_err: "Échec de l’envoi. Vous pouvez m’écrire directement par e-mail.",
     f_mail:
       "Votre application e-mail va s’ouvrir : appuyez sur Envoyer pour terminer.",
     f_req: "Veuillez remplir les champs obligatoires.",
     contactTxt:
-      "Basé à Goma, je suis disponible pour des missions et des postes en RDC. Écrivez-moi pour échanger sur un projet.",
+      "Basé à Goma, je suis disponible pour des missions et des postes en RDC. Écrivez-moi pour discuter d’un projet.",
   },
   en: {
     n_about: "About",
     n_skills: "Skills",
     n_exp: "Professional experience",
-    n_work: "Key achievements",
+    n_work: "Key projects",
     n_certs: "Certifications",
     n_edu: "Education",
     n_contact: "Contact",
-    role: "Information management, GIS and MEAL specialist",
+    role: "Information Management, GIS and Monitoring & Evaluation (MEAL) Specialist",
     lead: "I turn field data into useful decisions for public health, humanitarian action and governance in the Democratic Republic of the Congo.",
-    cta1: "Get in touch",
-    cta2: "See my career",
+    cta1: "Contact me",
+    cta2: "View my experience",
     cta3: "Download my CV",
     about1:
-      "A computer science graduate, I have supported digital projects and field operations across four DRC provinces since 2021. At eGov Africa, the national partner of LM International, I work with the Provincial Health Divisions (DPS) on antenatal care, births, vaccination and gender-based violence (GBV) data.",
+      "I hold a Bachelor's degree in Computer Science and have supported digital projects and field operations across four provinces of the DRC since 2021. At eGov Africa, the national partner of LM International, I work with Provincial Health Divisions (DPS) on tracking antenatal care, births, vaccination and gender-based violence data.",
     about2:
-      "My work spans the full data cycle: designing collection tools, quality control, analysis, dashboards and team training. Protecting sensitive information about women and children guides everything I do.",
+      "My approach covers the full data cycle: data collection tool design, quality control, analysis, dashboards and team training. Protecting sensitive information about women and children guides my work.",
     facts: [
       ["Based in", "Goma, North Kivu (DRC)"],
       ["Mobility", "North Kivu, South Kivu, Ituri, Kinshasa and beyond"],
-      ["Sectors", "Public health, humanitarian, governance"],
+      ["Sectors", "Public health, humanitarian action, governance"],
       [
         "Languages",
         "French (native), Swahili (bilingual), Lingala (fluent), English (professional)",
@@ -281,29 +281,29 @@ const T = {
     stats: [
       ["10,000+", "parcels and buildings mapped in QGIS"],
       ["100+", "officers and directors trained"],
-      ["10", "team members supervised"],
+      ["10", "staff supervised"],
       ["4", "provinces covered"],
     ],
     skillsSub:
-      "Tools I use in the field and in the office, from collection to reporting.",
+      "Tools used in the field and office, from data collection to reporting.",
     skills: [
       [
-        "Mobile collection and surveys",
-        "Forms with skip logic and validation rules, testing, field supervision, enumerator training.",
+        "Mobile data collection and surveys",
+        "Design of conditional forms with validation constraints, testing, collection supervision and enumerator training.",
         ["KoboToolbox", "KoboCollect", "XLSForm", "eGov"],
       ],
       [
-        "Monitoring, evaluation and accountability",
-        "Indicator tracking, health facility follow-up visits, satisfaction surveys, analysis of community feedback and rumors.",
+        "Monitoring, Evaluation and Accountability",
+        "Indicator monitoring, health-facility follow-up visits, satisfaction surveys, feedback and community rumor analysis.",
         ["MEAL", "Indicators", "Accountability"],
       ],
       [
         "Data quality",
-        "Completeness and consistency checks, cleaning, deduplication, consolidation, anomaly detection, archiving.",
+        "Completeness and consistency checks, cleaning, deduplication, consolidation, anomaly detection and archiving.",
         ["Validation", "Cleaning", "Traceability"],
       ],
       [
-        "Analysis and visualization",
+        "Data analysis and visualization",
         "Interactive dashboards, pivot tables, indicators and operational reports for decision-makers.",
         ["Advanced Excel", "Power BI", "Tableau", "Qlik Sense"],
       ],
@@ -314,17 +314,17 @@ const T = {
       ],
       [
         "GIS and mapping",
-        "Digitizing, geocoding, boundary delineation, area calculation and thematic mapping.",
+        "Vectorization, geocoding, boundary delineation, area calculation and thematic mapping.",
         ["QGIS", "Georeferencing"],
       ],
       [
         "Health and protection",
-        "ANC, vaccination, births, GBV, support to DPS systems; sensitive data protection.",
+        "Antenatal care, vaccination, births, GBV, DPS system support and sensitive data protection.",
         ["DHIS2", "SNIGS", "WASH/IPC (digital support)"],
       ],
       [
         "Coordination and training",
-        "Team supervision, partnerships with institutions and NGOs, skills transfer, reporting.",
+        "Team supervision, institutional and NGO partnerships, skills transfer and reporting.",
         ["Coordination", "Training", "Documentation"],
       ],
       [
@@ -343,7 +343,7 @@ const T = {
       ],
       [
         "Python for data analysis",
-        "Exploration, preparation, descriptive analysis and visualization of datasets in Jupyter Notebook.",
+        "Data exploration, preparation, descriptive analysis and visualization using Jupyter Notebook.",
         ["Pandas", "NumPy", "Matplotlib", "Seaborn"],
       ],
     ],
@@ -353,11 +353,11 @@ const T = {
         t: "Operations Officer, Humanitarian Data",
         o: "eGov Africa · Goma and Bukavu, DRC",
         b: [
-          "Coordinates operations and supervises a team of 10 officers (recruitment, appraisal, planning).",
-          "Collects and consolidates data from health facilities in Goma and Bukavu using the eGov app and KoboCollect.",
-          "Digitizes standard DPS forms with LM International: antenatal care, vaccination, births and GBV case management (legal, psychosocial, medical and reintegration components).",
-          "Carries out follow-up visits in health facilities, verifies data quality and shares findings with teams; runs satisfaction surveys and analyzes community feedback and rumors.",
-          "Produces indicators, dashboards and descriptive analyses (Excel, Power BI, Python); supports birth registration initiatives and WASH/IPC data tracking.",
+          "Coordinates operational activities and supervises a team of 10 staff members (recruitment, evaluation and planning).",
+          "Collects and consolidates data from health facilities in Goma and Bukavu using the eGov application and KoboCollect.",
+          "Digitizes standardized DPS forms with LM International: antenatal care, vaccination, births and GBV case management (legal, psychosocial, medical and reintegration components).",
+          "Conducts follow-up visits to health facilities, checks data quality and shares findings with teams; conducts satisfaction surveys and analyzes community feedback and rumors.",
+          "Produces indicators, dashboards and descriptive analyses (Excel, Power BI, Python); supports birth registration initiatives and WASH/IPC data monitoring.",
         ],
         tags: ["KoboToolbox", "XLSForm", "DHIS2", "SNIGS", "Power BI"],
       },
@@ -562,63 +562,89 @@ $("#bTheme").onclick = () => {
 };
 const st = store("theme");
 if (st === "dark" || st === "light") theme(st);
-const FORM_KEY = ""; // clé d’accès Web3Forms (voir instructions) : vide = ouverture de l’application e-mail
+const FORM_KEY = "a85d53ae-629a-4cf3-82fa-17a42755e0ff";
 const MAIL = "rolandiragimihigo851@gmail.com";
-$("#cf").addEventListener("submit", async (e) => {
-  e.preventDefault();
-  const f = e.target,
-    d = T[document.documentElement.lang] || T.fr,
-    s = $("#cfs");
-  if (f.botcheck.value) return;
-  if (!f.checkValidity()) {
-    s.textContent = d.f_req;
-    return;
-  }
-  const v = Object.fromEntries(new FormData(f));
-  if (FORM_KEY) {
+
+const form = $("#cf");
+
+if (form) {
+  const submitBtn = form.querySelector('button[type="submit"]');
+  const status = $("#cfs");
+
+  form.addEventListener("submit", async (e) => {
+    e.preventDefault();
+
+    const d = T[document.documentElement.lang] || T.fr;
+    const botcheck = form.elements.namedItem("botcheck");
+
+    // Champ anti-spam : si un robot le remplit, on ignore l'envoi.
+    if (botcheck && botcheck.value) return;
+
+    if (!form.checkValidity()) {
+      form.reportValidity();
+      if (status) status.textContent = d.f_req;
+      return;
+    }
+
+    const formData = new FormData(form);
+
+    // Web3Forms attend la clé d'accès dans les données du formulaire.
+    formData.set("access_key", FORM_KEY);
+    formData.set(
+      "from_name",
+      "Portfolio - " + (formData.get("name") || "Visiteur"),
+    );
+
+    const originalText = submitBtn ? submitBtn.textContent : "";
+
+    if (submitBtn) {
+      submitBtn.disabled = true;
+      submitBtn.textContent = "Sending...";
+    }
+    if (status) status.textContent = "";
+
     try {
-      const r = await fetch("https://api.web3forms.com/submit", {
+      const response = await fetch("https://api.web3forms.com/submit", {
         method: "POST",
-        headers: {
-          "Content-Type": "application/json",
-          Accept: "application/json",
-        },
-        body: JSON.stringify({
-          access_key: FORM_KEY,
-          subject: v.subject,
-          name: v.name,
-          email: v.email,
-          phone: v.phone,
-          message: v.message,
-          from_name: "Portfolio - " + v.name,
-        }),
+        body: formData,
       });
-      const j = await r.json();
-      if (j.success) {
-        s.textContent = d.f_ok;
-        f.reset();
-        return;
+
+      // Lire d'abord le texte évite une erreur JSON opaque si le serveur
+      // renvoie exceptionnellement une page HTML ou une réponse vide.
+      const responseText = await response.text();
+      let result;
+
+      try {
+        result = JSON.parse(responseText);
+      } catch {
+        console.error("Réponse Web3Forms non JSON :", responseText);
+        throw new Error("Réponse inattendue du serveur.");
       }
-    } catch (x) {}
-    s.textContent = d.f_err;
-    return;
-  }
-  const body =
-    v.message +
-    "\n\n" +
-    v.name +
-    "\nE-mail : " +
-    v.email +
-    "\nTél. : " +
-    (v.phone || "-");
-  location.href =
-    "mailto:" +
-    MAIL +
-    "?subject=" +
-    encodeURIComponent(v.subject) +
-    "&body=" +
-    encodeURIComponent(body);
-  s.textContent = d.f_mail;
-});
+
+      if (response.ok && result.success) {
+        if (status) status.textContent = d.f_ok;
+        form.reset();
+      } else {
+        console.error("Erreur Web3Forms :", result);
+        if (status) {
+          status.textContent = result.message || d.f_err;
+        }
+      }
+    } catch (error) {
+      console.error("Erreur lors de l'envoi du formulaire :", error);
+      if (status) status.textContent = d.f_err;
+    } finally {
+      if (submitBtn) {
+        submitBtn.disabled = false;
+        submitBtn.textContent = originalText;
+      }
+    }
+  });
+} else {
+  console.warn(
+    'Formulaire de contact introuvable : vérifie id="cf" dans index.html.',
+  );
+}
+
 const sl = store("lang");
 render(sl === "en" ? "en" : "fr");
