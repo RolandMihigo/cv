@@ -250,7 +250,7 @@ const T = {
       "Votre application e-mail va s’ouvrir : appuyez sur Envoyer pour terminer.",
     f_req: "Veuillez remplir les champs obligatoires.",
     contactTxt:
-      "Basé à Goma, je suis disponible pour des missions et des postes en RDC. Écrivez-moi pour discuter d’un projet.",
+      "Basé à Goma, en République démocratique du Congo, je suis ouvert aux opportunités professionnelles et aux missions partout dans le monde. Je reste disponible pour échanger sur les modalités de collaboration, les conditions de travail et les arrangements convenus d’un commun accord. N’hésitez pas à me contacter pour discuter de vos projets et de la manière dont nous pourrions collaborer",
   },
   en: {
     n_about: "About",
@@ -491,7 +491,7 @@ const T = {
     f_mail: "Your email app will open: press Send to finish.",
     f_req: "Please fill in the required fields.",
     contactTxt:
-      "Based in Goma, I am available for assignments and positions in the DRC. Write to me to discuss a project.",
+      "Based in Goma, Democratic Republic of the Congo, I am open to professional opportunities and assignments worldwide. I am willing to discuss relocation, working arrangements, and terms of collaboration based on mutually agreed conditions. Feel free to contact me to discuss your projects and potential opportunities to work together.",
   },
 };
 const $ = (s) => document.querySelector(s);
